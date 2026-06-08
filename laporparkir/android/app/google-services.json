@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "512823430782",
+    "firebase_url": "https://laporparkir-48609-default-rtdb.firebaseio.com",
+    "project_id": "laporparkir-48609",
+    "storage_bucket": "laporparkir-48609.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512823430782:android:c62fa8e5ebd5188b26922f",
+        "android_client_info": {
+          "package_name": "com.example.laporparkir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5mpdTHP9eUYtM5AmR-mK72YzpljxbLEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
